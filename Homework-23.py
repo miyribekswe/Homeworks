@@ -106,3 +106,9 @@ def pin_urinish(pin_lar, togri="1234"):
 
 print(pin_urinish(["1111", "0000", "1234"]))
 print(pin_urinish(["1111", "2222", "3333"]))
+#Test
+1)B
+2)C
+3)C
+4)C
+5)A
